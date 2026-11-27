@@ -1,16 +1,38 @@
-## Hi there 👋
+## Hey there! 👋 I'm Nithin
 
-<!--
-**tunknithin/tunknithin** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Aspiring Software Developer | CSE Student | Tech Enthusiast
 
-Here are some ideas to get you started:
+Learning by building, growing by experimenting. 🚀
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a Computer Science Engineering student passionate about technology, programming, and building projects that solve real-world problems. I enjoy exploring new technologies, experimenting with ideas, and continuously improving my development skills.
+
+
+### 👨‍💻 About Me
+- 🌱 Always exploring new technologies and improving my development skills.
+- 🔭 Building projects and exploring new ideas.
+- 🧩 Interested in problem-solving and innovative technology.
+- 👯 Open to collaborations and open-source contributions.
+- ⚡ Turning curiosity into code!
+
+- 🛠️ Tech Stack & Tools
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=c,python,html,css,js,git,github,vscode,streamlit&theme=dark" />
+</p>
+
+🤝 Connect With Me
+
+<p align="left">
+  <a href="https://github.com/tunknithin">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="YOUR_LINKEDIN_URL">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+</p>
+
+⚡ A Little Reminder
+
+"Great things are built one step at a time. Keep learning, keep building, and never stop exploring."
+
+⭐ Thanks for visiting my profile! Have a great day.
